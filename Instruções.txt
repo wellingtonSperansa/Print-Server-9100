@@ -1,0 +1,3 @@
+Precisa instalar o Pyton com patch 3.11
+
+https://www.python.org/downloads/windows/
